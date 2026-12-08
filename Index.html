@@ -1,0 +1,73 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <title>Snake Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="game-container">
+
+    <header>
+      <h1>SNAKE <span>GAME</span></h1>
+      <p>Eat. Grow. Survive.</p>
+    </header>
+
+    <section class="score-panel">
+      <div class="score-box">
+        <span>SCORE</span>
+        <strong id="score">0</strong>
+      </div>
+
+      <div class="score-box">
+        <span>BEST</span>
+        <strong id="bestScore">0</strong>
+      </div>
+    </section>
+
+    <div class="game-status" id="status">
+      Press START to play
+    </div>
+
+    <div class="canvas-wrapper">
+      <canvas id="gameCanvas"
+              width="360"
+              height="360">
+      </canvas>
+
+      <div class="overlay" id="overlay">
+        <h2 id="overlayTitle">SNAKE GAME</h2>
+        <p id="overlayText">Ready for a challenge?</p>
+        <button id="startBtn">START GAME</button>
+      </div>
+    </div>
+
+    <section class="game-controls">
+      <button id="pauseBtn">Ⅱ PAUSE</button>
+      <button id="restartBtn">↻ RESTART</button>
+    </section>
+
+    <section class="mobile-controls">
+      <button class="direction up" data-dir="up">▲</button>
+
+      <div class="horizontal-controls">
+        <button class="direction" data-dir="left">◀</button>
+        <button class="direction" data-dir="down">▼</button>
+        <button class="direction" data-dir="right">▶</button>
+      </div>
+    </section>
+
+    <footer>
+      <p>Use arrow keys or touch controls to move</p>
+      <p>Built with HTML5 Canvas & JavaScript</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
